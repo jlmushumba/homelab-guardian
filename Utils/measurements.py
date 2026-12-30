@@ -20,7 +20,7 @@ def ram_measurements() -> tuple:
 
     
 
-def disk_measurements(path) -> tuple:
+def disk_measurements(path=os.path.abspath(os.sep)) -> tuple:
     disk = psutil.disk_usage(path)
     return (disk.total, disk.used, disk.free, disk.percent)
     
